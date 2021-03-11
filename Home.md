@@ -7,4 +7,4 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 It's just a test:
 * Point 1
 * Point 2
-  * <a id='anchor>'Point 2a</a>
+  * <a id='anchor'>Point 2a</a>
