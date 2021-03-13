@@ -1,6 +1,6 @@
-#Some tests
+# Some tests
 
-This is **strong** isn't it? And __italic__, or?
+This is **strong** isn't it? And _italic_, or?
 #First  level headline
 ##Second level headline
 ###Third level headline
