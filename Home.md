@@ -12,6 +12,12 @@ This is **strong** isn't it? And _italic_, or?
 **strong**
 _italic_
 
+<H1>Third test</H1>
+<H2>Headline 2</h2>
+<b>bold</b>
+<i>italic</i>
+<ol><li>line 1</li><li>Line 2</li></ol>
+<ul><li>line 1</li><li>Line 2</li></ul>
 
 
 # Welcome to the mympdplaylist-skill wiki!
