@@ -9,6 +9,7 @@ Do you want to be able to control all MPD players with all Mycroft systems?
 
 <p>It is strongly recommended to blacklist the skills mycroft-playback-control.mycroftai and mycroft-volume.mycroftai.</p>
 <p>For users who have compiled their own playlists, especially if they include internet radio streams, my skill might be helpful.</p>
+
 ## Hints for the configuration of the skill:
 <p>MPD server 1
 <p>Default radio (IP 1): Enter the IP address of the first MPD player<br>
