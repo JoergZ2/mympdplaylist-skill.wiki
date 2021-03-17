@@ -40,8 +40,8 @@ The original language is german, a further localization by the author is only av
 
 ### More Example Sentences
 #### The current output
-Turn on the radio (if Mycroft and MPD are in the same room) or
-Turn on the radio in the kitchen (if MPD is in a different room than Mycroft).
+Turn on the radio (if Mycroft and MPD are in the same room) or<br>
+Turn on the radio in the kitchen (if MPD is in a different room than Mycroft)<br>
 Turn the radio [in the kitchen] off
 
 #### Current Playlist
