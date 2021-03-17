@@ -12,9 +12,9 @@ Möchtest du mit allen Mycroft Systemen alle MPD Player steuern können?</p>
 Ein weiterer Unterschied (zu forslund‘s skill) besteht darin, dass dieser Skill darauf ausgelegt ist, mehrere MPD-Server zu managen. Er ist eher nicht gut geeignet, eine MPD Installation auf demselben Gerät zu steuern, auf dem auch Mycroft läuft. Denn wenn MPD auf demselben Gerät läuft, auf dem Mycroft installiert ist, funktioniert die Wakeword Erkennung nicht mehr. Mag sein, dass es mit dem blacklisting der  Skills mycroft-playback-control.mycroftai und mycroft-volume.mycroftai zusammenhängt.
 ## Konfiguration des Skills auf home.mycroft.ai:
 ## MPD-Server 1
-**Standardradio (IP 1):** Trage die IP-Adresse des ersten MPD-Players ein<br>
-**Port:** 6600 MPD Standardport<br>
-**Placement:** Raumbezeichnung des MPD-Players.<br>
+Standardradio (IP 1): Trage die IP-Adresse des ersten MPD-Players ein<br>
+Port: 6600 MPD Standardport<br>
+Placement: Raumbezeichnung des MPD-Players.<br>
 Hinweis: Diese Bezeichnung sollte identisch sein mit der Placement-Bezeichnung des Mycroft Devices, das sich im selben Raum befindet wie der MPD Player. Denn nur dann ist es nicht erforderlich die Raumbezeichnung zu nennen. Der Skill benutzt die Placement Angabe aus der Gerätekonfiguration von home.mycroft.ai
 Falls es weitere MPD-Player gibt, sind die Angaben entsprechend für jede Instanz zu machen.
 <p>[Falls es mehrere Mycroft Devices gibt, dann bitte die Konfiguration für jedes Gerät wiederholen. In home.mycroft.ai erscheinen dann im Skill mehrere Tabs.]
