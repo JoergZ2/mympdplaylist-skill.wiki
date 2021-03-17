@@ -1,5 +1,5 @@
 WIKI
-German Version (DeutscheVersion)
+German Version (Deutsche Version)
 <H1>Preliminary note</H1>
 This skill tries to make the handling of saved playlists for the player MPD comfortable. There is a very good MPD skill from forslund. If you don't use playlists, but only have a music collection of music files, you should use his skill.
 If you can answer three or more questions with yes, you should try this skill:
