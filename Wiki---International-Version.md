@@ -1,5 +1,4 @@
-WIKI
-German Version (Deutsche Version)
+<a href="https://github.com/JoergZ2/mympdplaylist-skill/wiki/Wiki---Deutsche-Version">German Version (Deutsche Version)</a>
 ## Preliminary note
 This skill tries to make the handling of saved playlists for the player MPD comfortable. There is a very good MPD skill from forslund. If you don't use playlists, but only have a music collection of music files, you should use his skill.
 If you can answer three or more questions with yes, you should try this skill:
