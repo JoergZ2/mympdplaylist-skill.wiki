@@ -70,7 +70,7 @@ Search [keyword] in the music database and play song (title | song) one (three, 
 ## Reference files in the locale/[language code] directory
 ### Files in Folder en-us
 #### Intent Files
-<p>**info_current_list.intent**<br>
+**info_current_list.intent**<br>
 which (songs | titles | songs | stations | channels) are on the current (list | playlist | playlist)?<br>
 which (songs | titles | songs | stations | channels) are on the radio (in | in the) {placement} on the current (list | playlist | playlist)<br>
 <br>
@@ -166,7 +166,7 @@ make  (radio | the radio | music player | the music player | mpd) (in | in the) 
 make  (radio | the radio | music player | the music player | mpd) (in | in the) {placement} a bit louder</p>
 
 ### Entity Files
-<p>**placement.entity**<br>
+**placement.entity**<br>
 :0<br>
 
 **playlist.entity**<br>
