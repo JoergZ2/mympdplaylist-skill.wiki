@@ -7,7 +7,6 @@ Gibt es in meinem Netzwerk mehr als einen MPD Player?<br>
 Gibt es mehr als ein Mycroft System im Haus / in der Wohnung?<br>
 Möchtest du mit allen Mycroft Systemen alle MPD Player steuern können?</p>
 
-<p>Dieser Skill versucht das Handling von playlisten für den Player MPD komfortabel zu gestalten. Es gibt einen sehr guten MPD-Skill von forslund. Wer keine Playlisten benutzt, sondern nur eine Musiksammlung aus Musik-Dateien benutzen möchte, sollte seinen Skill verwenden.
 <p>Für Benutzer, die eigenen Playlisten zusammengestellt haben, insbesondere wenn diese Internet-Radio-Streams beinhalten, könnte mein Skill hilfreich sein.
 Ein weiterer Unterschied (zu forslund‘s skill) besteht darin, dass dieser Skill darauf ausgelegt ist, mehrere MPD-Server zu managen. Er ist eher nicht gut geeignet, eine MPD Installation auf demselben Gerät zu steuern, auf dem auch Mycroft läuft. Denn wenn MPD auf demselben Gerät läuft, auf dem Mycroft installiert ist, funktioniert die Wakeword Erkennung nicht mehr. Mag sein, dass es mit dem blacklisting der  Skills mycroft-playback-control.mycroftai und mycroft-volume.mycroftai zusammenhängt.
 
