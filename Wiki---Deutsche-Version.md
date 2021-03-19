@@ -8,9 +8,11 @@ Gibt es mehr als ein Mycroft System im Haus / in der Wohnung?<br>
 Möchtest du mit allen Mycroft Systemen alle MPD Player steuern können?</p>
 
 <p>Für Benutzer, die eigenen Playlisten zusammengestellt haben, insbesondere wenn diese Internet-Radio-Streams beinhalten, könnte mein Skill hilfreich sein.
-Ein weiterer Unterschied (zu forslund‘s skill) besteht darin, dass dieser Skill darauf ausgelegt ist, mehrere MPD-Server zu managen. Er ist eher nicht gut geeignet, eine MPD Installation auf demselben Gerät zu steuern, auf dem auch Mycroft läuft. Denn wenn MPD auf demselben Gerät läuft, auf dem Mycroft installiert ist, funktioniert die Wakeword Erkennung nicht mehr. Mag sein, dass es mit dem blacklisting der  Skills mycroft-playback-control.mycroftai und mycroft-volume.mycroftai zusammenhängt.
+Ein weiterer Unterschied (zu forslund‘s skill) besteht darin, dass dieser Skill darauf ausgelegt ist, mehrere MPD-Server zu managen. Er ist eher nicht gut geeignet, eine MPD Installation auf demselben Gerät zu steuern, auf dem auch Mycroft läuft. Denn wenn MPD auf demselben Gerät läuft, auf dem Mycroft installiert ist, funktioniert die Wakeword Erkennung nicht mehr. Mag sein, dass es mit dem blacklisting des Skills mycroft-volume.mycroftai zusammenhängt.
 
-Es wird dringend empfohlen, die Skills mycroft-playback-control.mycroftai und mycroft-volume.mycroftai zu <a href="https://mycroft-ai.gitbook.io/docs/skill-development/faq#how-do-i-disable-a-skill">blacklisten</a> oder zu deaktivieren.
+Es wird dringend empfohlen, den Skills mycroft-volume.mycroftai zu <a href="https://mycroft-ai.gitbook.io/docs/skill-development/faq#how-do-i-disable-a-skill">blacklisten</a> oder zu deaktivieren.
+
+Unter nicht vollständig reproduzierbaren Bedingungen kann es zu Konflikten mit dem mycroft-playback-control.mycroftai Skill kommen. Bitte Berichte dazu unter Issues.
 
 ## Konfiguration des Skills auf home.mycroft.ai:
 
