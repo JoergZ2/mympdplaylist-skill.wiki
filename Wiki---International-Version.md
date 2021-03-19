@@ -7,7 +7,9 @@ Is there more than one MPD player in the network?
 Is there more than one Mycroft system in the house / apartment?
 Do you want to be able to control all MPD players with all Mycroft systems?
 
-**It is strongly recommended to <a href="https://mycroft-ai.gitbook.io/docs/skill-development/faq#how-do-i-disable-a-skill">blacklist</a> or to deactivate the skills mycroft-playback-control.mycroftai and mycroft-volume.mycroftai.**
+**It is strongly recommended to <a href="https://mycroft-ai.gitbook.io/docs/skill-development/faq#how-do-i-disable-a-skill">blacklist</a> or to deactivate the skill mycroft-volume.mycroftai.**
+
+Under not fully reproducible conditions, conflicts with the mycroft-playback-control.mycroftai skill may occur. Please report on this at Issues.
 
 <p>For users who have compiled their own playlists, especially if they include internet radio streams, my skill might be helpful.</p>
 
@@ -21,7 +23,7 @@ If there are further MPD players, the corresponding information has to be given.
 
 [If there are multiple Mycroft Devices, then please repeat the configuration for each device].
 
-Another difference (from forslund's skill) is that this skill is designed to manage multiple MPD servers. It is rather not well suited to manage an MPD installation on the same device that Mycroft is running on. This is because if MPD is running on the same device that Mycroft is installed on, the wakeword detection will no longer work. May be it is related to the blacklisting of the skills mycroft-playback-control.mycroftai and mycroft-volume.mycroftai.
+Another difference (from forslund's skill) is that this skill is designed to manage multiple MPD servers. It is rather not well suited to manage an MPD installation on the same device that Mycroft is running on. This is because if MPD is running on the same device that Mycroft is installed on, the wakeword detection will no longer work. May be it is related to the blacklisting of the skill mycroft-volume.mycroftai.
 
 If **several** Mycroft devices are used - regardless of whether multiple MPD servers are also running on the local network - then it would make a lot of sense to add a room name to the "Placement" configuration field at home.mycroft.ai for all devices (Devices → Edit → Placement). If an MPD instance is running in the same room (not on the same device!), the name of Placement of the Mycroft device must match the Placement specification in the skill configuration. This is to identify if the MPD server in the same room is meant or an MPD server in another room.
 
