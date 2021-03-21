@@ -7,8 +7,6 @@ Is there more than one MPD player in the network?
 Is there more than one Mycroft system in the house / apartment?
 Do you want to be able to control all MPD players with all Mycroft systems?
 
-**It is strongly recommended to <a href="https://mycroft-ai.gitbook.io/docs/skill-development/faq#how-do-i-disable-a-skill">blacklist</a> or to deactivate the skill mycroft-volume.mycroftai.**
-
 Under not fully reproducible conditions, conflicts with the mycroft-playback-control.mycroftai skill may occur. Please report on this at Issues.
 
 <p>For users who have compiled their own playlists, especially if they include internet radio streams, my skill might be helpful.</p>
